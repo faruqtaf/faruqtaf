@@ -3,7 +3,7 @@
 ![Hero Image](https://faruqahmed.unaux.com/image/hero.jpg)
 <br>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=35E980&vCenter=true&width=435&height=40&lines=A+Web+Developer;A+Web+Designer;A+Freelancer)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&pause=1000&color=33d3de&vCenter=true&width=435&height=40&lines=A+Web+Developer;A+Web+Designer;A+Freelancer)
 
 ## 💫 About Me:
 I have 5 years of experience at TAF Technology agency. I can convert any designs from Figma to Elementor. If you have such kind of projects, please let me know via mail. I'm interested & available for project based work.
@@ -40,7 +40,7 @@ I would always like to have an opportunity to work in such a position where I wi
 <tr>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{Languages}}$
+### $\color{#33d3de}{\textsf{Languages}}$
 
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js" height="50"/>
 
@@ -48,7 +48,7 @@ I would always like to have an opportunity to work in such a position where I wi
 </td>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{Frontend}}$
+### $\color{#33d3de}{\textsf{Frontend}}$
 
 <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react" height="50"/>
 
@@ -59,7 +59,7 @@ I would always like to have an opportunity to work in such a position where I wi
 <tr>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{Backend}}$
+### $\color{#33d3de}{\textsf{Backend}}$
 
 <img src="https://skillicons.dev/icons?i=flask,nodejs,express,fastapi" height="50"/>
 
@@ -67,7 +67,7 @@ I would always like to have an opportunity to work in such a position where I wi
 </td>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{AI / ML}}$
+### $\color{#33d3de}{\textsf{AI / ML}}$
 
 <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="45" height="45"/>
 <img src="https://cdn.simpleicons.org/langchain/7FC8FF" width="45" height="45"/>
@@ -77,14 +77,14 @@ I would always like to have an opportunity to work in such a position where I wi
 <tr>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{Databases}}$
+### $\color{#33d3de}{\textsf{Databases}}$
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" height="50"/>
 
 </td>
 <td width="50%" valign="top">
 
-### $\color{#35E980}{\textsf{Cloud}}$
+### $\color{#33d3de}{\textsf{Cloud}}$
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure" height="50"/>
 
@@ -94,7 +94,7 @@ I would always like to have an opportunity to work in such a position where I wi
 <tr>
 <td colspan="2" valign="top">
 
-### $\color{#35E980}{\textsf{Tools and Platforms}}$
+### $\color{#33d3de}{\textsf{Tools and Platforms}}$
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,arduino" height="50"/>
 
 </td>
