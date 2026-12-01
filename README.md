@@ -1,4 +1,4 @@
-# $\color{#35E980}{\textsf{Hey, I’m Faruq Ahmed 👋}}$
+# $\color{#33d3de}{\textsf{Hey, I’m Faruq Ahmed 👋}}$
 
 ![Hero Image](https://faruqahmed.unaux.com/image/hero.jpg)
 <br>
