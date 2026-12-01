@@ -25,14 +25,14 @@ I would always like to have an opportunity to work in such a position where I wi
 
 ## 🌐 My Portfolio:
 #### 🔗 Website: [faruqahmed.unaux.com](https://faruqahmed.unaux.com/portfolio/)
-#### 🔗 Resume: [$\color{#35E980}{\textsf{drive.google.com}}$](https://drive.google.com/file/d/1ZAsfkyPrn3ihtiXLc29zp1mRhrJfumnI/view)
-#### 🔗 Business Theme: [$\color{#35E980}{\textsf{faruq-ahmed.unaux.com}}$](https://faruq-ahmed.unaux.com/business/)
-#### 🔗 Corporate Theme: [$\color{#35E980}{\textsf{faruq-ahmed.unaux.com}}$](https://faruq-ahmed.unaux.com/corporate/)
-#### 🔗 Charity Theme: [$\color{#35E980}{\textsf{faruq-ahmed.unaux.com}}$](https://faruq-ahmed.unaux.com/charity/)
-#### 🔗 Education Theme: [$\color{#35E980}{\textsf{faruq.unaux.com}}$](https://faruq.unaux.com/education/)
-#### 🔗 Travel Theme: [$\color{#35E980}{\textsf{faruq.unaux.com}}$](https://faruq.unaux.com/travel/)
-#### 🔗 Workspace Theme: [$\color{#35E980}{\textsf{faruq.unaux.com}}$](https://faruq.unaux.com/workspace/)
-#### [$\color{#35E980}{\textsf{Click and More project}}$](https://faruq.framer.ai/project/)
+#### 🔗 Resume: [drive.google.com](https://drive.google.com/file/d/1ZAsfkyPrn3ihtiXLc29zp1mRhrJfumnI/view)
+#### 🔗 Business Theme: [faruq-ahmed.unaux.com](https://faruq-ahmed.unaux.com/business/)
+#### 🔗 Corporate Theme: [faruq-ahmed.unaux.com](https://faruq-ahmed.unaux.com/corporate/)
+#### 🔗 Charity Theme: [faruq-ahmed.unaux.com](https://faruq-ahmed.unaux.com/charity/)
+#### 🔗 Education Theme: [faruq.unaux.com](https://faruq.unaux.com/education/)
+#### 🔗 Travel Theme: [faruq.unaux.com](https://faruq.unaux.com/travel/)
+#### 🔗 Workspace Theme: [faruq.unaux.com](https://faruq.unaux.com/workspace/)
+#### [Click and More project](https://faruq.framer.ai/project/)
 <br>
 
 ## 👨‍💻 Skills & Experiance:
