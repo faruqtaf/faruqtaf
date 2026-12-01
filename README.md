@@ -24,7 +24,7 @@ I would always like to have an opportunity to work in such a position where I wi
 <br>
 
 ## 🌐 My Portfolio:
-#### 🔗 Website: [$\color{#35E980}{\textsf{faruqahmed.unaux.com}}$](https://faruqahmed.unaux.com/portfolio/)
+#### 🔗 Website: [faruqahmed.unaux.com](https://faruqahmed.unaux.com/portfolio/)
 #### 🔗 Resume: [$\color{#35E980}{\textsf{drive.google.com}}$](https://drive.google.com/file/d/1ZAsfkyPrn3ihtiXLc29zp1mRhrJfumnI/view)
 #### 🔗 Business Theme: [$\color{#35E980}{\textsf{faruq-ahmed.unaux.com}}$](https://faruq-ahmed.unaux.com/business/)
 #### 🔗 Corporate Theme: [$\color{#35E980}{\textsf{faruq-ahmed.unaux.com}}$](https://faruq-ahmed.unaux.com/corporate/)
