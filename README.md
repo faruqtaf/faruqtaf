@@ -24,7 +24,7 @@ I would always like to have an opportunity to work in such a position where I wi
 <br>
 
 ## 🌐 My Portfolio:
-#### 🔗 [Hire Me ↗](https://faruqahmed.unaux.com/portfolio/)
+#### 🔗 [Hire Me ⤴](https://faruqahmed.unaux.com/portfolio/)
 #### 🔗 [Resume](https://drive.google.com/file/d/1ZAsfkyPrn3ihtiXLc29zp1mRhrJfumnI/view)
 #### 🔗 [Business Theme](https://faruq-ahmed.unaux.com/business/)
 #### 🔗 [Corporate Theme](https://faruq-ahmed.unaux.com/corporate/)
